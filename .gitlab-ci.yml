@@ -23,7 +23,7 @@ default:
       gitea_password: "admin_pwd"
       vaultwarden_password: "admin_panel_pwd"
       ssh_key: "~/.ssh/id_rsa"
-      dotfiles_repo: "https://gitlab.com/ericdriussi/dotfiles.git"
+      dotfiles_repo: "https://gitlab.com/devintheshell/dotfiles.git"
       EOF
 
 run_job:

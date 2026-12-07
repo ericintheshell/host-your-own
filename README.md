@@ -28,7 +28,7 @@ is found in dotfiles).
 ### A Debian based VPS
 
 The script requires a Debian based VPS. If you want this to work on other
-distros, feel free to [open a MR](https://gitlab.com/ericdriussi/host-your-own/-/merge_requests/new).
+distros, feel free to [open a MR](https://gitlab.com/devintheshell/host-your-own/-/merge_requests/new).
 
 Assuming it's for personal use, the cheapest most basic VPS you can find should
 be enough.
